@@ -50,11 +50,11 @@ function Kontakt() {
             color: INK
           }}
         >
-          Napíšte mi
+          Napíšte nám
         </Typography>
         
         <Typography sx={{ color: MUTED, mb: 5, fontSize: "1.05rem" }}>
-          Máte záujem o doučovanie alebo sa chcete len na niečo spýtať? Vyplňte formulár nižšie a ja sa vám čo najskôr ozvem.
+          Máte záujem o úvodnú konzultáciu alebo sa chcete len na niečo spýtať? Vyplňte formulár nižšie a my sa Vám čo najskôr ozveme.
         </Typography>
 
         <form onSubmit={handleSubmit}>
